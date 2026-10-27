@@ -5,6 +5,7 @@
 
 <p align="center">
   <a href="https://velog.io/@diqkraud/posts"><img src="https://img.shields.io/badge/Tech%20Blog-Velog-20C997?style=for-the-badge&amp;logo=velog&amp;logoColor=white" alt="Velog 기술 블로그" height="28" /></a>
+  <a href="https://daesan12.github.io/"><img src="https://img.shields.io/badge/Web-Portfolio-4964C8?style=for-the-badge" alt="웹 포트폴리오" height="28" /></a>
 </p>
 
 ### Tech Stack
@@ -65,4 +66,5 @@
 사용자의 신체 정보와 목표에 맞는 식단·운동 루틴을 **AI로 추천**하고, 식단과 운동 기록을 관리·공유하는 서비스입니다.
 
 2인 팀에서 백엔드를 맡아 Django REST Framework로 JWT 인증과 식단·운동·커뮤니티 API를 구현했습니다. **AI 추천 결과를 저장하는 로직**도 담당했습니다.
+
 
