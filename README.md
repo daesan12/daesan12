@@ -10,10 +10,13 @@
 
 ### Projects
 
-- **[OnTop](https://github.com/daesan12/OnTop#readme)** — 웹에서 즐기는 3D 보드게임 광장 / Backend / 우수 프로젝트, 누적 가입자 469명
-- **[Familink](https://github.com/daesan12/Familink#readme)** — 가족의 일상 공유와 AI 안부 통화 / Backend & Infrastructure
-- **[JalTaShu](https://github.com/daesan12/JalTaShu#readme)** — 공공자전거 현황과 도착 시점 예측 / Infrastructure / 우수 프로젝트
-- **[HealthFit](https://github.com/daesan12/healthfit-backend#readme)** — AI 식단과 운동 추천 / Backend
+<p><a href="https://github.com/daesan12/OnTop#readme"><picture><source media="(max-width:600px)" srcset="./assets/profile-v24/ontop-mobile.png"><img src="./assets/profile-v24/ontop.png" width="820" alt="OnTop: 웹에서 즐기는 3D 보드게임 광장 / Backend / 실시간 통신, 공유 뽑기, 스킨 등록과 AI 운영 / 우수 프로젝트 선정, 누적 가입자 469명"></picture></a></p>
+
+<p><a href="https://github.com/daesan12/JalTaShu#readme"><picture><source media="(max-width:600px)" srcset="./assets/profile-v24/jaltashu-mobile.png"><img src="./assets/profile-v24/jaltashu.png" width="820" alt="JalTaShu: 공공자전거 현황과 도착 시점 예측 / Infrastructure / Blue/Green 배포, Jenkins 운영, DB 백업과 복원 / 우수 프로젝트 선정"></picture></a></p>
+
+<p><a href="https://github.com/daesan12/Familink#readme"><picture><source media="(max-width:600px)" srcset="./assets/profile-v24/familink-mobile.png"><img src="./assets/profile-v24/familink.png" width="820" alt="Familink: 가족의 일상 공유와 AI 안부 통화 / Backend & Infrastructure / 그룹과 피드 API, S3 업로드, AWS 운영"></picture></a></p>
+
+<p><a href="https://github.com/daesan12/healthfit-backend#readme"><picture><source media="(max-width:600px)" srcset="./assets/profile-v24/healthfit-mobile.png"><img src="./assets/profile-v24/healthfit.png" width="820" alt="HealthFit: AI 식단과 운동 추천 서비스 / Backend / JWT 인증, 식단과 운동 API, AI 추천 결과 저장"></picture></a></p>
 
 ---
 
