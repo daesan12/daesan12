@@ -10,13 +10,32 @@
 
 ### Projects
 
-<p><a href="https://github.com/daesan12/OnTop#readme"><picture><source media="(max-width:600px)" srcset="./assets/profile-v24/ontop-mobile.png"><img src="./assets/profile-v24/ontop.png" width="820" alt="OnTop: 웹에서 즐기는 3D 보드게임 광장 / Backend / 실시간 통신, 공유 뽑기, 스킨 등록과 AI 운영 / 우수 프로젝트 선정, 누적 가입자 469명"></picture></a></p>
+<p><a href="https://github.com/daesan12/OnTop">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile-v25/ontop-dark-mobile.png">
+  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/profile-v25/ontop-light-mobile.png">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v25/ontop-dark.png">
+  <img src="./assets/profile-v25/ontop-light.png" width="820" alt="OnTop. 같은 3D 공원에서 대화하고 게임하며 캐릭터를 꾸미는 멀티플레이 서비스. 백엔드 / 실시간 통신. 우수 프로젝트 선정. 누적 가입자 469명. 의상 등록을 코드 수정과 재배포에서 분리. 재시도에도 티켓 차감과 보상 지급은 한 번만. 긴급 제보 알림과 일반 문의 요약 자동화">
+</picture>
+</a></p>
 
-<p><a href="https://github.com/daesan12/JalTaShu#readme"><picture><source media="(max-width:600px)" srcset="./assets/profile-v24/jaltashu-mobile.png"><img src="./assets/profile-v24/jaltashu.png" width="820" alt="JalTaShu: 공공자전거 현황과 도착 시점 예측 / Infrastructure / Blue/Green 배포, Jenkins 운영, DB 백업과 복원 / 우수 프로젝트 선정"></picture></a></p>
+<p><a href="https://github.com/daesan12/JalTaShu">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile-v25/jaltashu-dark-mobile.png">
+  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/profile-v25/jaltashu-light-mobile.png">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v25/jaltashu-dark.png">
+  <img src="./assets/profile-v25/jaltashu-light.png" width="820" alt="잘타슈. 현재 자전거 수와 도착 시점의 예상 잔여 수, 이동 경로를 알려주는 서비스. 인프라. 우수 프로젝트 선정. 팀이 개발한 수집과 예측 모듈의 실행 환경 연결. 보관용 파일과 예측용 메시지의 전달 방식 합의. 저장된 값과 조회 결과를 비교해 연동 오류 추적">
+</picture>
+</a></p>
 
-<p><a href="https://github.com/daesan12/Familink#readme"><picture><source media="(max-width:600px)" srcset="./assets/profile-v24/familink-mobile.png"><img src="./assets/profile-v24/familink.png" width="820" alt="Familink: 가족의 일상 공유와 AI 안부 통화 / Backend & Infrastructure / 그룹과 피드 API, S3 업로드, AWS 운영"></picture></a></p>
-
-<p><a href="https://github.com/daesan12/healthfit-backend#readme"><picture><source media="(max-width:600px)" srcset="./assets/profile-v24/healthfit-mobile.png"><img src="./assets/profile-v24/healthfit.png" width="820" alt="HealthFit: AI 식단과 운동 추천 서비스 / Backend / JWT 인증, 식단과 운동 API, AI 추천 결과 저장"></picture></a></p>
+<p><a href="https://github.com/daesan12/Familink">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile-v25/familink-dark-mobile.png">
+  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/profile-v25/familink-light-mobile.png">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v25/familink-dark.png">
+  <img src="./assets/profile-v25/familink-light.png" width="820" alt="Familink. 떨어져 지내는 가족이 일상을 공유하고 AI 안부 통화로 소식을 확인하는 모바일 서비스. 백엔드 / 인프라. 가족마다 다른 역할과 권한을 관리하는 데이터 구조. 글을 삭제해도 유지되는 하루 한 번의 적립 규칙. 모바일 사진 업로드 연동과 AWS 배포 환경 구성">
+</picture>
+</a></p>
 
 ---
 
