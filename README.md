@@ -32,10 +32,10 @@
 </picture></a></p>
 
 <p><a href="https://github.com/daesan12/healthfit-backend#readme"><picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile-v26/healthfit-dark-mobile.png">
-  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/profile-v26/healthfit-light-mobile.png">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v26/healthfit-dark.png">
-  <img src="./assets/profile-v26/healthfit-light.png" width="820" alt="HealthFit: AI 식단과 운동 추천 서비스 / Backend / JWT 인증, 식단과 운동 API, AI 추천 결과 저장">
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile-v27/healthfit-dark-mobile.png">
+  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/profile-v27/healthfit-light-mobile.png">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v27/healthfit-dark.png">
+  <img src="./assets/profile-v27/healthfit-light.png" width="820" alt="HealthFit: AI 식단과 운동 추천 서비스 / Backend / JWT 인증, 식단과 운동 API, AI 추천 결과 저장">
 </picture></a></p>
 
 ---
